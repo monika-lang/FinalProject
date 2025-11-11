@@ -184,7 +184,7 @@ void TestList::CreateTest()
 
 	Tests[index].AddQuestions();
 
-	for (char c : "Test created :D") {
+	for (char c : "\nTest created :D") {
 		cout << c;
 		Sleep(30);
 	}
