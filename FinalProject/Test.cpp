@@ -23,7 +23,7 @@ void Test::AddQuestions()
 		cout << "A. " << answers[0] << "\tB. " << answers[1] << endl << endl;
 		cout << "C. " << answers[2] << "\tD. " << answers[3] << endl << endl;
 
-		for (char c : "Enter the number of the answer which is correct: ") {
+		for (char c : "Enter the letter of the answer which is correct: ") {
 			cout << c;
 			Sleep(50);
 		}
