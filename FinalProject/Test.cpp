@@ -2,6 +2,7 @@
 
 void Test::AddQuestions()
 {
+	system("cls");
 	for (int i = 0; i < question_ammount; i++) {
 		for (char c : "Enter the question: ") {
 			cout << c;
@@ -41,7 +42,7 @@ void Test::AddQuestions()
 		}
 		
 		Questions.push_back(Question(question, answers, ans));
-
+		system("cls");
 	}
 	
 

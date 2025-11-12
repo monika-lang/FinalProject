@@ -60,7 +60,7 @@ char TestList::GuestMenu()
 void TestList::ShowTests()
 {
 	for (int i = 0; i < Tests.GetCount(); i++) {
-		cout << i + 1 << Tests[i].GetName() << endl;
+		cout << i + 1 << ". " << Tests[i].GetName() << endl;
 		Sleep(25);
 	}
 	if (Tests.GetCount() == 0) {
@@ -100,7 +100,11 @@ void TestList::Testing()
 
 	int question_ammount = Tests[select-1].GetAmmount();
 
-	SingleLinkedList<Question> recieved_questions = Tests[select - 1].getQuestions();
+	SingleLinkedList<Question> recieved_questions;
+
+	for (int i = 0; i < question_ammount; i++) {
+		recieved_questions.push_back(Tests[select - 1].getQuestions()[i]);
+	}
 
 	int correct_questions = 0;
 	system("cls");
@@ -155,6 +159,7 @@ void TestList::Testing()
 	cout << correct_questions;
 	cout << "/";
 	cout << question_ammount << endl;
+
 	system("pause");
 }
 
@@ -184,7 +189,7 @@ void TestList::CreateTest()
 
 	Tests[index].AddQuestions();
 
-	for (char c : "\nTest created :D") {
+	for (char c : "Test created :D") {
 		cout << c;
 		Sleep(30);
 	}

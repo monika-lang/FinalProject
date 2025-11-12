@@ -72,7 +72,7 @@ int main() {
                     }
                     else if (admin_select == '4') {
                         system("cls");
-                        for (char c : "RETURNING TO USER SELECT...") {
+                        for (char c : "RETURNING TO USER SELECT...\n\n") {
                             cout << c;
                             Sleep(50);
                         }
@@ -99,7 +99,7 @@ int main() {
                 }
                 else if (guest_select == '3') {
                     system("cls");
-                    for (char c : "RETURNING TO USER SELECT...") {
+                    for (char c : "RETURNING TO USER SELECT...\n\n") {
                         cout << c;
                         Sleep(50);
                     }
@@ -108,7 +108,7 @@ int main() {
                 }
                 else {
                     system("cls");
-                    for (char c : "INCORRECT SELECTION") {
+                    for (char c : "INCORRECT SELECTION\n\n") {
                         cout << c;
                         Sleep(50);
                     }
@@ -119,7 +119,7 @@ int main() {
         }
         else if (select == '3') {
             system("cls");
-            for (char c : "Thanks for using this program :D") {
+            for (char c : "Thanks for using this program :D\n") {
                 cout << c;
                 Sleep(10);
             }
@@ -129,7 +129,7 @@ int main() {
         }
         else {
             system("cls");
-            for (char c : "INCORRECT SELECTION") {
+            for (char c : "INCORRECT SELECTION\n") {
                 cout << c;
                 Sleep(50);
             }

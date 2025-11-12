@@ -56,7 +56,7 @@ public:
 		return question_ammount;
 	}
 
-	SingleLinkedList<Question> getQuestions(){
+	SingleLinkedList<Question>& getQuestions(){
 		return Questions;
 	}
 
